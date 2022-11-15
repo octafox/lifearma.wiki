@@ -1,1 +1,11 @@
-aFDSSF
+## Indice Regolamento:
+
+ - [Generale](regolamentoGenerale.md#Generale)
+ - [Azioni](regolamentoAzioni.md#Azioni)
+   - [No Fire Zone](regolamentoAzioni.md#No-Fire-Zone)
+   - [Banca Federale](regolamentoAzioni.md#Banca-Federale)
+ - [Civili](regolamentoCivili.md#Civili)
+ - [Polizia](regolamentoPolizia.md#Poliza)
+   - [Armamento Polizia](regolamentoPolizia.md#Armamento-Polizia)
+ - [Ribelli](regolamentoRibelli.md#Ribelli)
+ - [Medici](regolamentoMedici.md#Medici)
